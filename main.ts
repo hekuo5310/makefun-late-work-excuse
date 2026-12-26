@@ -1,6 +1,6 @@
 // The Elevator Unionized — entry for u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.
 // Late to work because the lift now holds a feelings check-in
-// at every single floor.
+// at every single floor on the way up.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
