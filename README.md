@@ -2,7 +2,7 @@
 
 [![make.fun · u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
 
-My entry for the make.fun bounty **The Elevator Unionized** (u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35), deadline 2026-12-26 16:10 Asia/Shanghai, $2.03 pool, 8 places paid.
+This repository holds my entry for the make.fun bounty **The Elevator Unionized** (u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35), deadline 2026-12-26 16:10 Asia/Shanghai, $2.03 pool, 8 places paid.
 
 > The elevator unionized overnight and now stops at every floor to discuss its feelings, and I respect the process.
 
